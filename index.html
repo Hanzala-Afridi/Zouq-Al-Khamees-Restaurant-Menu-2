@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-pattern" id="bg-anim"></div>
+    <header class="header">
+        <h1>Zouq Al Khamis</h1>
+        <h2 class="arabic-heading">مطعم ذوق الخميس</h2>
+        <p class="subtitle">Restaurant Branch 2</p>
+    </header>
+
+    <main class="menu-container">
+        <section class="image-grid" id="menu-grid" aria-label="Menu Images">
+            <!-- Images will be injected here via JavaScript -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-title">Zouq Al Khamis Restaurant Branch 2</h2>
+            <p class="arabic-text">طريق الملك فهد، الشرفية، خميس مشيط، المملكة العربية السعودية</p>
+            <p class="location-text"><i class="fas fa-map-marker-alt"></i> Location: King Fahd Road, District AL
+                Sharafiyah, City Khamis Mushayt, Kingdom of Saudia Arabia.</p>
+            <div class="contact-info">
+                <p>Phone Number or Whatsapp:</p>
+                <div class="phones">
+                    <a href="tel:0559551350" class="phone-link">055 955 1350</a>
+                    <span class="separator">&bull;</span>
+                    <a href="tel:0172386357" class="phone-link">017 238 6357</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Zooming Images -->
+    <div id="image-modal" class="modal">
+        <span class="close-btn" id="close-modal">&times;</span>
+        <div class="modal-inner">
+            <img class="modal-content" id="zoomed-image" alt="Zoomed Menu Item">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
